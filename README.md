@@ -1,11 +1,11 @@
 # Calculator
 
-A simple Python calculator utlity.
+A simple Python calculator utility.
 
-## Functons
+## Functions
 
 - `add(a, b)` — returns the sum of a and b
-- `subtract(a, b)` — returns the diference of a and b
+- `subtract(a, b)` — returns the difference of a and b
 - `multiply(a, b)` — returns the product of a and b
 - `divide(a, b)` — returns the quotient of a and b
 
@@ -16,7 +16,7 @@ from calculator import add
 print(add(2, 3))  # 5
 ```
 
-## Runing Tests
+## Running Tests
 
 ```
 pytest test_calculator.py

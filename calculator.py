@@ -9,5 +9,5 @@ def multiply(a, b):
 
 def divide(a, b):
     if b == 0:
-        raise ValueError("Cannot divide by zeor")  # typo: zeor
+        raise ValueError("Cannot divide by zero")  # typo: zeor
     return a / b
