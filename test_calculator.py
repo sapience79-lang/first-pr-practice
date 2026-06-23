@@ -9,4 +9,10 @@ def test_subtract():
 def test_multiply():
     assert multiply(3, 4) == 12
 
-# TODO: test_divide is missing
+def test_divide():
+    assert divide(10, 2) == 5.0
+
+def test_divide_by_zero():
+    import pytest
+    with pytest.raises(ValueError, match="Cannot divide by zero"):
+        divide(1, 0)
